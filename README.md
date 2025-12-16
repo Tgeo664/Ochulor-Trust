@@ -4,9 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Work Online</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link> http: workonline.com="stylesheet" href="style.css">
+</head> 
+<body>body {
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
     <header>
         <nav>
             <ul>
